@@ -65,7 +65,7 @@ lastUpdated: 2026-09-16
  ## Makers that I Just Like (ただ好きなだけ):
 - [Ricoh Imaging](https://www.ricoh-imaging.co.jp/japan/)
 - [OM Digital Solutions](https://jp.omsystem.com)
-- [Moneytree](https://getmoneytree.com/jp/home)
+- [Moneytree](https://getmoneytree.com/jp/company/careers)
 - 昔の[Evernote](https://evernote.com/ja-jp)
 - [ZEBRA (文具)](https://www.zebra.co.jp/)
 - [Moodle](https://moodle.org)
