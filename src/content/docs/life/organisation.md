@@ -45,6 +45,8 @@ lastUpdated: 2026-09-16
 - [芝浦工業大学・宇宙データ解析研究室](https://www.shibaura-it.ac.jp/faculty/laboratory/00151.html)
 ## Companies
 - [Cloudflare](https://www.cloudflare.com/careers/)
+- [さくらインターネット](https://www.sakura.ad.jp/recruit/)
+- [AWS](https://www.amazon.jobs/content/en/teams/amazon-web-services/)
 - [Walt Disney Animation Studio](https://www.disneyanimation.com/teams/?type=technology)
 - [Pixar](https://www.pixar.com/careers/)
 - Bun
