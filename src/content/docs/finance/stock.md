@@ -31,6 +31,9 @@ title: 株
 #### 銀行業
 - 8360 [三菱ＵＦＪフィナンシャル・グループ](https://www.mufg.jp/ir/index.html) x1
 	- Moneytreeなど自前主義を貫き金融基板を握ろうとする野心に期待
+#### 陸運業
+- 9023 [東京メトロ](https://www.tokyometro.jp/corporate/ir/index.html)
+	- 東京メトロのサービスは日本の誇れる文化である
 ### NYSE
 - NET [Cloudflare, Inc.](https://www.cloudflare.net/home/default.aspx) x1
 	- インターネットはCloudflareがいるから成り立っている
@@ -56,8 +59,6 @@ title: 株
 	- 東急の都市開発はクールである（渋谷/原宿）
 - 9007 [小田急電鉄](https://www.odakyu.jp/ir/)
 	- 小田急の都市開発はクールである（下北沢）
-- 9023 [東京メトロ](https://www.tokyometro.jp/corporate/ir/index.html)
-	- 東京メトロのサービスは日本の誇れる文化である
 - 9202 [ANA](https://www.ana.co.jp/group/investors/)
 	- ANAはこれからも官僚機構のJALに対峙できる日本のリーディングエアカンパ二であってほしいと思う
 - KORG（非公開）
